@@ -1,0 +1,191 @@
+/* ==========================================================================
+   PÁGINA DE CATÁLOGO / BÚSQUEDA (catalogo.html)
+   ========================================================================== */
+
+.catalog-section {
+  padding: 2.75rem 0 3.25rem;
+}
+
+.catalog-header {
+  margin-bottom: 1.75rem;
+}
+
+.catalog-heading {
+  font-size: var(--fs-h1);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--text-main);
+  margin-bottom: 0.65rem;
+}
+
+.catalog-filters {
+  margin-bottom: 2.5rem;
+}
+
+.filter-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.3rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.filter-pill:visited {
+  color: var(--text-visited);
+}
+
+.filter-pill:hover {
+  background-color: var(--bg-sand);
+  border-color: var(--text-light);
+  color: var(--primary);
+}
+
+.filter-pill:focus,
+.filter-pill:focus-visible {
+  border-color: var(--primary);
+  color: var(--primary);
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.filter-pill.is-active,
+.filter-pill.is-active:visited {
+  background-color: var(--bg-dark);
+  border-color: transparent;
+  color: var(--text-on-dark);
+}
+
+.filter-pill.is-active:hover,
+.filter-pill.is-active:focus,
+.filter-pill.is-active:focus-visible {
+  background-color: var(--bg-dark-btn-hover);
+  border-color: transparent;
+  color: var(--text-on-dark);
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 2.5rem;
+  row-gap: 2.25rem;
+}
+
+.catalog-card {
+  display: grid;
+  grid-template-columns: var(--catalog-cover-width) 1fr;
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.catalog-media {
+  position: relative;
+  width: var(--catalog-cover-width);
+  height: var(--catalog-cover-height);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.catalog-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.catalog-card:hover .catalog-cover {
+  transform: scale(1.03);
+}
+
+.btn-fav {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border-soft);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-fav svg {
+  width: 16px;
+  height: 16px;
+  transition: fill 0.2s ease;
+}
+
+.btn-fav:hover {
+  background-color: var(--fav-red-bg);
+  border-color: var(--fav-red);
+  color: var(--fav-red);
+  transform: scale(1.06);
+}
+
+.btn-fav:hover svg {
+  fill: currentColor;
+}
+
+.btn-fav:focus-visible {
+  border-color: var(--fav-red);
+  color: var(--fav-red);
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 50%;
+}
+
+.catalog-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 0.2rem;
+}
+
+.catalog-title {
+  font-size: clamp(1.35rem, 1.1vw + 0.95rem, 1.65rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-main);
+}
+
+.catalog-meta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+.catalog-price {
+  font-size: clamp(1.1rem, 0.45vw + 0.95rem, 1.25rem);
+  font-weight: 600;
+  color: var(--text-main);
+  margin-top: 0.85rem;
+  margin-bottom: 1.15rem;
+}
+
+.catalog-btn {
+  width: 100%;
+  max-width: 225px;
+  padding: 0.85rem 1.25rem;
+}
+

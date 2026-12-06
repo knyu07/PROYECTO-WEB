@@ -1,0 +1,44 @@
+/* ==========================================================================
+   MODO OSCURO (Reutilizando las mismas variables CSS)
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Acentos más luminosos para destacar sobre fondo oscuro */
+    --primary: #E87A52;
+    --primary-hover: #F28B66;
+    --primary-visited: #D96B43;
+
+    /* Superficies en gris cálido muy oscuro (sin negro puro #000) */
+    --bg-cream: #1C1917;
+    --bg-card: #26221F;
+    --bg-sand: #2E2925;
+    --bg-sand-hover: #3A332E;
+    --bg-peach: #241E1B;
+    --bg-sage: #21251E;
+    --bg-newsletter: #24201D;
+    --bg-dark: #141210;
+    --bg-dark-btn: #3A332E;
+    --bg-dark-btn-hover: #4A413B;
+
+    /* Textos con contraste superior a 4.5:1 */
+    --text-main: #F4EFE6;
+    --text-visited: #DFD4C5;
+    --text-muted: #B8ADA0;
+    --text-light: #9C9083;
+    --text-on-dark: #F4EFE6;
+    --text-on-dark-muted: #B8ADA0;
+    --text-on-dark-visited: #DFD4C5;
+
+    /* Bordes, foco, favoritos y sombras */
+    --border-soft: #38322D;
+    --border-card: #332D28;
+    --border-dark: #2E2925;
+    --focus-ring: #F28B66;
+    --fav-red: #F05252;
+    --fav-red-bg: #3B2020;
+
+    --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.35);
+    --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.25);
+  }
+}

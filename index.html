@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LevelUp Games: tienda de videojuegos físicos, consolas actuales y clásicos retro.">
+  <title>LevelUp Games · Videojuegos físicos, consolas y retro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/reutilizables.css">
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="CSS/responsive.css">
+  <link rel="stylesheet" href="CSS/dark.css">
+</head>
+<body>
+  <a class="skip-link" href="#!contenido-principal">Saltar al contenido principal</a>
+
+  <!-- ====================================================================
+       HEADER REUTILIZABLE (Común a todas las páginas del sitio)
+       ==================================================================== -->
+  <!-- "header" es el contenedor para el encabezado del sitio -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand" aria-label="LevelUp Games, ir al inicio">
+          <img src="imagenes/logo-icon.jpg" alt="" class="brand-icon" width="32" height="32">
+          <span class="brand-text">
+            <span class="brand-name">LevelUp</span>
+            <span class="brand-sub">GAMES</span>
+          </span>
+        </a>
+
+        <!-- "nav" es el contenedor para la navegación principal -->
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="catalogo.html">Videojuegos</a></li>
+            <li><a href="#!">Consolas</a></li>
+            <li><a href="#!">Retro</a></li>
+            <li><a href="#!">Ofertas</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <form class="search-form" role="search" action="#!ofertas" method="get">
+          <label for="buscador-juegos" class="sr-only">Buscar videojuegos o consolas</label>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="buscador-juegos" name="q" class="search-input" placeholder="¿A qué te apetece jugar?">
+        </form>
+
+        <a href="#!ofertas" class="cart-link" aria-label="Carrito de compras, 0 artículos">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Carrito</span>
+          <!-- El número de artículos en el carrito se actualizará dinámicamente mediante JavaScript -->
+          <!-- badge y rounded-pill activan el componente insignia redondeada de Bootstrap, y cart-badge se encarga de "pintar encima" -->
+          <span class="cart-badge badge rounded-pill">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       CONTENIDO PRINCIPAL
+       ==================================================================== -->
+  <!-- "main" es el contenedor para el contenido principal de la página -->     
+  <main id="contenido-principal">
+    <!-- SECCIÓN HERO -->
+    <!-- "section" es un contenedor para una sección de contenido -->
+    <section class="hero-section" aria-labelledby="hero-titulo">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="mono-label">Tu próxima partida empieza aquí</p>
+          <h1 class="hero-title" id="hero-titulo">Juegos reales.<br>Cajas reales.</h1>
+          <p class="hero-desc">
+            Conserva el formato físico en una era digital. Tócalo. Colecciónalo. Vívelo de verdad.
+          </p>
+          <!-- "btn" activa el componente de botón de Bootstrap, y btn-primary lo pinta con el color principal -->
+          <a href="#!ofertas" class="btn btn-primary">
+            <span>Encuentra tu próximo juego</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- "figure" funciona como contenedor para agrupar contenido independiente (normalmente una imagen, un gráfico, un diagrama o un bloque de código) que forma una unidad por sí misma. -->
+        <figure class="hero-media">
+          <img src="imagenes/hero-gameboy.png" alt="Consola Nintendo Game Boy clásica sobre mesa de madera junto a cartuchos de Super Mario Land y Tetris" class="hero-image" width="540" height="360">
+          <div class="hero-badge-top" aria-hidden="true">
+            <strong class="hero-badge-value">−10 %</strong>
+            <span class="hero-badge-text">en tu primera compra</span>
+          </div>
+          <div class="hero-badge-bottom" aria-hidden="true">
+            <img src="imagenes/logo-icon.jpg" alt="" class="badge-mini-logo" width="16" height="16">
+            <span class="mono-label">CÓDIGO: HOLA10</span>
+          </div>
+          <!--"figcaption" sirve para añadir un pie de foto o leyenda a un contenido visual, va dentro de "figure"-->
+          <figcaption class="sr-only">Promoción de bienvenida del 10 % de descuento con el código HOLA10</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CATEGORÍAS -->
+    <section class="categories-section" id="videojuegos" aria-labelledby="categorias-titulo">
+      <div class="container categories-layout">
+        <h2 class="categories-heading" id="categorias-titulo">Cada partida tiene su lugar</h2>
+
+        <ul class="categories-list">
+          <li>
+            <a href="catalogo.html" class="category-card">
+              <span class="category-card-label">
+                <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                  <path d="M6 12h4"></path>
+                  <path d="M8 10v4"></path>
+                  <circle cx="15.5" cy="11" r="0.9" fill="currentColor"></circle>
+                  <circle cx="17.5" cy="13" r="0.9" fill="currentColor"></circle>
+                </svg>
+                <span>Videojuegos</span>
+              </span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </li>
+
+          <li id="consolas">
+            <a href="#!retro" class="category-card">
+              <span class="category-card-label">
+                <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <line x1="7" y1="15" x2="7.01" y2="15"></line>
+                </svg>
+                <span>Consolas</span>
+              </span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a href="#!retro" class="category-card">
+              <span class="category-card-label">
+                <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="6" r="2.5"></circle>
+                  <line x1="12" y1="8.5" x2="12" y2="15"></line>
+                  <rect x="5" y="15" width="14" height="4" rx="1.5"></rect>
+                </svg>
+                <span>Retro</span>
+              </span>
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DESCUENTOS -->
+    <section class="discounts-section" id="ofertas" aria-labelledby="descuentos-titulo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="descuentos-titulo">Con descuentos</h2>
+            <p class="section-subtitle">Ofertas para darte ese capricho pendiente.</p>
+          </div>
+          <a href="#!ofertas" class="section-link">
+            <span>Ver ofertas</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <div class="product-main">
+              <img src="imagenes/celeste.png" alt="Carátula física de Celeste para Nintendo Switch" class="product-cover" width="90" height="120">
+              <div class="product-info">
+                <span class="product-discount">−75 %</span>
+                <h3 class="product-title">Celeste</h3>
+                <p class="product-meta">Nintendo Switch · Físico</p>
+                <p class="product-price">
+                  <strong class="price-current">4,74 €</strong>
+                  <del class="price-old">18,99 €</del>
+                </p>
+              </div>
+            </div>
+            <button type="button" class="btn-add" aria-label="Añadir Celeste al carrito">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-main">
+              <img src="imagenes/unpacking.png" alt="Carátula física de Unpacking para Nintendo Switch" class="product-cover" width="90" height="120">
+              <div class="product-info">
+                <span class="product-discount">−33 %</span>
+                <h3 class="product-title">Unpacking</h3>
+                <p class="product-meta">Nintendo Switch · Físico</p>
+                <p class="product-price">
+                  <strong class="price-current">19,95 €</strong>
+                  <del class="price-old">29,95 €</del>
+                </p>
+              </div>
+            </div>
+            <button type="button" class="btn-add" aria-label="Añadir Unpacking al carrito">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN RETRO Y VENTAJAS -->
+    <section class="retro-section" id="retro" aria-labelledby="retro-titulo">
+      <div class="container">
+        <div class="retro-banner">
+          <div class="retro-image-wrap">
+            <img src="imagenes/retro-snes.jpeg" alt="Consola Super Nintendo con una pila de cartuchos y dos mandos clásicos" class="retro-image" width="560" height="360">
+          </div>
+          <div class="retro-content">
+            <p class="mono-label">Clásicos con mucha vida</p>
+            <h2 class="retro-title" id="retro-titulo">Tu primera consola. O tu próximo flechazo.</h2>
+            <p class="retro-desc">
+              De Nintendo Switch a los clásicos de siempre. Revisadas, cuidadas y listas para jugar.
+            </p>
+            <a href="#!ofertas" class="btn btn-dark">
+              <span>Explorar tus clásicos</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <ul class="benefits-grid">
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            <h3 class="benefit-title">Cuidado en cada envío</h3>
+            <p class="benefit-desc">Tu pedido en casa en 24-72 h.</p>
+          </li>
+
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <h3 class="benefit-title">Compra con tranquilidad</h3>
+            <p class="benefit-desc">Pago seguro y 30 días para devolver.</p>
+          </li>
+
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <h3 class="benefit-title">De jugadores a jugadores</h3>
+            <p class="benefit-desc">Te ayudamos a elegir tu próxima partida.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN BOLETÍN -->
+    <section class="newsletter-section" aria-labelledby="newsletter-titulo">
+      <div class="container newsletter-grid">
+        <div class="newsletter-copy">
+          <div class="newsletter-overline">
+            <img src="imagenes/logo-icon.jpg" alt="" class="badge-mini-logo" width="16" height="16">
+            <span class="mono-label">Guarda tu partida</span>
+          </div>
+          <h2 class="newsletter-title" id="newsletter-titulo">Un buen juego nos une.</h2>
+          <p class="newsletter-desc">
+            Novedades, joyas retro y ofertas de las buenas. Sin ruido, solo lo que merece la pena.
+          </p>
+        </div>
+
+        <div class="newsletter-form-wrap">
+          <form class="newsletter-form" action="#!" method="post">
+            <label for="correo-boletin" class="sr-only">Tu correo electrónico</label>
+            <input type="email" id="correo-boletin" name="email" class="newsletter-input" placeholder="Tu correo electrónico" required>
+            <button type="submit" class="newsletter-submit" aria-label="Suscribirse al boletín">
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+          <p class="newsletter-legal">
+            Al suscribirte aceptas nuestra política de privacidad. Puedes darte de baja cuando quieras.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER REUTILIZABLE (Común a todas las páginas del sitio)
+       ==================================================================== -->
+  <!-- "footer" es el contenedor para el pie de página del sitio -->   
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a href="index.html" class="footer-brand">
+            <img src="imagenes/logo-icon.jpg" alt="" class="brand-icon" width="28" height="28">
+            <span>LevelUp Games</span>
+          </a>
+          <p class="footer-tagline">Un lugar para quienes nunca dejaron de jugar.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Enlaces del pie de página">
+          <ul class="footer-col">
+            <li><a href="#!">Sobre LevelUp</a></li>
+            <li><a href="#!">Envíos y devoluciones</a></li>
+            <li><a href="#!">Contacto</a></li>
+          </ul>
+          <ul class="footer-col">
+            <li><a href="#!">Preguntas frecuentes</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer">Whatsapp <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LevelUp Games. Juega a tu ritmo.</p>
+        <ul class="footer-legal-list">
+          <li><a href="#!">Aviso legal</a></li>
+          <li><a href="#!">Privacidad</a></li>
+          <li><a href="#!">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

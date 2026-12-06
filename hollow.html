@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hollow Knight para Nintendo Switch en formato físico en LevelUp Games. Un pequeño héroe. Un reino por descubrir.">
+  <title>Hollow Knight · LevelUp Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/reutilizables.css">
+  <link rel="stylesheet" href="CSS/hollow.css">
+  <link rel="stylesheet" href="CSS/responsive.css">
+  <link rel="stylesheet" href="CSS/dark.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- ====================================================================
+       HEADER REUTILIZABLE (Común a todas las páginas del sitio)
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="index.html" class="brand" aria-label="LevelUp Games, ir al inicio">
+          <img src="imagenes/logo-icon.jpg" alt="" class="brand-icon" width="32" height="32">
+          <span class="brand-text">
+            <span class="brand-name">LevelUp</span>
+            <span class="brand-sub">GAMES</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="catalogo.html">Videojuegos</a></li>
+            <li><a href="#!">Consolas</a></li>
+            <li><a href="#!">Retro</a></li>
+            <li><a href="#!">Ofertas</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <form class="search-form" role="search" action="#!ofertas" method="get">
+          <label for="buscador-juegos" class="sr-only">Buscar videojuegos o consolas</label>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="buscador-juegos" name="q" class="search-input" placeholder="¿A qué te apetece jugar?">
+        </form>
+
+        <a href="#!" class="cart-link" aria-label="Carrito de compras, 0 artículos">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>Carrito</span>
+          <span class="cart-badge badge rounded-pill">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       CONTENIDO PRINCIPAL — FICHA DE PRODUCTO
+       ==================================================================== -->
+  <main id="contenido-principal">
+    <!-- Esto es la navegación por migas de pan (pequeña ruta de enlaces)-->
+    <nav class="breadcrumb-nav" aria-label="Ruta de navegación">
+      <div class="container">
+        <!-- clase "breadcrumb" activa el componente de migas de pan de Bootstrap -->
+        <ol class="breadcrumb breadcrumb-list mb-0">
+          <li class="breadcrumb-item"><a href="catalogo.html">Videojuegos</a></li>
+          <li class="breadcrumb-item"><a href="#!">Nintendo Switch</a></li>
+          <li class="breadcrumb-item breadcrumb-current" aria-current="page">Hollow Knight</li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- DETALLE DEL PRODUCTO -->
+    <section class="product-detail-section" aria-labelledby="producto-titulo">
+      <div class="container product-detail-grid">
+        <!-- Galería izquierda -->
+        <div class="product-gallery">
+          <div class="product-gallery-main">
+            <img src="imagenes/Hollow Knight/portada.jpeg" alt="Carátula principal de Hollow Knight para Nintendo Switch" class="product-main-image" width="440" height="460">
+            <button type="button" class="btn-fav" aria-label="Añadir Hollow Knight a favoritos">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+
+          <ul class="product-gallery-thumbs" aria-label="Capturas de Hollow Knight">
+            <li>
+              <button type="button" class="gallery-thumb is-active" aria-label="Ver captura 1 de Hollow Knight: combate en Ciudad de Lágrimas">
+                <img src="imagenes/Hollow Knight/screen1.jpg" alt="Captura de combate en Hollow Knight" width="140" height="88">
+              </button>
+            </li>
+            <li>
+              <button type="button" class="gallery-thumb" aria-label="Ver captura 2 de Hollow Knight: exploración en cavernas">
+                <img src="imagenes/Hollow Knight/screen2.jpg" alt="Captura de exploración en cavernas de Hollow Knight" width="140" height="88">
+              </button>
+            </li>
+            <li>
+              <button type="button" class="gallery-thumb" aria-label="Ver captura 3 de Hollow Knight: sendero verde y puente">
+                <img src="imagenes/Hollow Knight/screen3.jpg" alt="Captura de escenario en Sendero Verde de Hollow Knight" width="140" height="88">
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Información y compra derecha -->
+        <div class="product-summary">
+          <p class="product-detail-meta">Aventura · Switch</p>
+          <h1 class="product-detail-title" id="producto-titulo">Hollow Knight</h1>
+          <p class="product-detail-tagline">Un pequeño héroe. Un reino por descubrir.</p>
+
+          <p class="product-detail-desc">
+            ¡Forja tu propio camino en Hollow Knight! Una aventura épica a través de un vasto reino de insectos y héroes que se encuentra en ruinas. Explora cavernas tortuosas, combate contra criaturas corrompidas y entabla amistad con extraños insectos, todo en un estilo clásico en 2D dibujado a mano.
+          </p>
+
+          <div class="product-platform">
+            <p class="mono-label" id="plataforma-label">Plataforma</p>
+            <div class="platform-options" role="group" aria-labelledby="plataforma-label">
+              <button type="button" class="platform-option is-selected" aria-pressed="true">Nintendo Switch</button>
+            </div>
+          </div>
+
+          <div class="product-purchase">
+            <p class="product-detail-price">14,74 €</p>
+            <!-- "btn" activa el componente de botón de Bootstrap, y btn-primary lo pinta con el color principal -->
+            <button type="button" class="btn btn-primary product-buy-btn">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN RESEÑAS -->
+    <section class="reviews-section" aria-labelledby="resenas-titulo">
+      <div class="container">
+        <h2 class="reviews-heading" id="resenas-titulo">Reseñas</h2>
+
+        <div class="reviews-layout">
+          <div class="reviews-intro">
+            <h3 class="reviews-subheading">¿Ya lo has jugado?</h3>
+            <p class="reviews-intro-text">
+              Comparte tu experiencia y ayuda a otros jugadores a elegir su próxima partida.
+            </p>
+          </div>
+
+          <form class="review-form" action="#!" method="post">
+            <label for="comentario-resena" class="sr-only">Escribe tu comentario sobre Hollow Knight</label>
+            <textarea id="comentario-resena" name="comentario" class="review-textarea" rows="4" placeholder="Escribe tu comentario..." required></textarea>
+            <div class="review-form-footer">
+              <p class="review-hint">Cuéntanos qué te ha parecido.</p>
+              <button type="button" class="btn btn-outline">Publicar reseña</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN VENTAJAS -->
+    <section class="benefits-section benefits-bordered" aria-labelledby="ventajas-titulo">
+      <div class="container">
+        <h2 class="sr-only" id="ventajas-titulo">Ventajas de comprar en LevelUp Games</h2>
+        <ul class="benefits-grid">
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            <h3 class="benefit-title">Cuidado en cada envío</h3>
+            <p class="benefit-desc">Tu pedido en casa en 24-72 h.</p>
+          </li>
+
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <h3 class="benefit-title">Compra con tranquilidad</h3>
+            <p class="benefit-desc">Pago seguro y 30 días para devolver.</p>
+          </li>
+
+          <li class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <h3 class="benefit-title">De jugadores a jugadores</h3>
+            <p class="benefit-desc">Te ayudamos a elegir tu próxima partida.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECCIÓN BOLETÍN -->
+    <section class="newsletter-section" aria-labelledby="newsletter-titulo">
+      <div class="container newsletter-grid">
+        <div class="newsletter-copy">
+          <div class="newsletter-overline">
+            <img src="imagenes/logo-icon.jpg" alt="" class="badge-mini-logo" width="16" height="16">
+            <span class="mono-label">Guarda tu partida</span>
+          </div>
+          <h2 class="newsletter-title" id="newsletter-titulo">Un buen juego nos une.</h2>
+          <p class="newsletter-desc">
+            Novedades, joyas retro y ofertas de las buenas. Sin ruido, solo lo que merece la pena.
+          </p>
+        </div>
+
+        <div class="newsletter-form-wrap">
+          <form class="newsletter-form" action="#!" method="post">
+            <label for="correo-boletin" class="sr-only">Tu correo electrónico</label>
+            <input type="email" id="correo-boletin" name="email" class="newsletter-input" placeholder="Tu correo electrónico" required>
+            <button type="button" class="newsletter-submit" aria-label="Suscribirse al boletín">
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </form>
+          <p class="newsletter-legal">
+            Al suscribirte aceptas nuestra política de privacidad. Puedes darte de baja cuando quieras.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER REUTILIZABLE (Común a todas las páginas del sitio)
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <a href="index.html" class="footer-brand">
+            <img src="imagenes/logo-icon.jpg" alt="" class="brand-icon" width="28" height="28">
+            <span>LevelUp Games</span>
+          </a>
+          <p class="footer-tagline">Un lugar para quienes nunca dejaron de jugar.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Enlaces del pie de página">
+          <ul class="footer-col">
+            <li><a href="#!">Sobre LevelUp</a></li>
+            <li><a href="#!">Envíos y devoluciones</a></li>
+            <li><a href="#!">Contacto</a></li>
+          </ul>
+          <ul class="footer-col">
+            <li><a href="#!">Preguntas frecuentes</a></li>
+            <li><a href="https://instagram.com">Instagram <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://whatsapp.com">Whatsapp <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LevelUp Games. Juega a tu ritmo.</p>
+        <ul class="footer-legal-list">
+          <li><a href="#!">Aviso legal</a></li>
+          <li><a href="#!">Privacidad</a></li>
+          <li><a href="#!">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
